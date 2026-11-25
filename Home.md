@@ -3,29 +3,29 @@
 *Pronounced "cliff".* A Language Server Protocol (LSP) implementation for CFML /
 ColdFusion, written in Go, and a command-line tool for the same checks.
 
-* Introduction to the project
-* Developer Documentation (command-line tools)
-  * Downloading the CLIF binaries
-  * Building CLIF from source
-  * Running the CLIF command-line tool
-    * Unresolved calls
-    * Linting projects and code
-    * Performing automated checks
-    * Formatting code
-    * Creating Code Maps
-    * Support for Frameworks
-    * Using the MCP server
-    * Using the GIT Hooks
-* Integrator Documentation (LSP and MCP tooling)
-  * Integrating the LSP server into your IDE
-  * LSP Initialization Options
-    * Formatter Options
-    * Linter Options
-    * Other Options
-  * LSP Commands
-  * Supported LSP editor options and default settings
-  * MCP Server Integration
-    * Available MCP Actions
-* Contributor Documentation (Build from source and contributing code)
-  * Building binaries from source
-  * Submitting code to the project
+* [Introduction to the project](Introduction-to-the-project)
+* [Developer Documentation (command-line tools)](Developer-Documentation)
+  * [Downloading the CLIF binaries](Downloading-the-CLIF-binaries)
+  * [Building CLIF from source](Building-CLIF-from-source)
+  * [Running the CLIF command-line tool](Running-the-CLIF-command-line-tool)
+    * [Unresolved calls](Unresolved-calls)
+    * [Linting projects and code](Linting-projects-and-code)
+    * [Performing automated checks](Performing-automated-checks)
+    * [Formatting code](Formatting-code)
+    * [Creating Code Maps](Creating-Code-Maps)
+    * [Support for Frameworks](Support-for-Frameworks)
+    * [Using the MCP server](Using-the-MCP-server)
+    * [Using the GIT Hooks](Using-the-GIT-Hooks)
+* [Integrator Documentation (LSP and MCP tooling)](Integrator-Documentation)
+  * [Integrating the LSP server into your IDE](Integrating-the-LSP-server-into-your-IDE)
+  * [LSP Initialization Options](LSP-Initialization-Options)
+    * [Formatter Options](Formatter-Options)
+    * [Linter Options](Linter-Options)
+    * [Other Options](Other-Options)
+  * [LSP Commands](LSP-Commands)
+  * [Supported LSP editor options and default settings](Supported-LSP-editor-options-and-default-settings)
+  * [MCP Server Integration](MCP-Server-Integration)
+    * [Available MCP Actions](Available-MCP-Actions)
+* [Contributor Documentation (Build from source and contributing code)](Contributor-Documentation)
+  * [Building binaries from source](Building-binaries-from-source)
+  * [Submitting code to the project](Submitting-code-to-the-project)
